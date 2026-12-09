@@ -4,7 +4,7 @@ Refatoração do desafio Android de cadastro de produtos em Kotlin. Mantém o fl
 
 ## Onde começar no código
 
-A camada `ui` contém as telas e os ViewModels. Em `domain` ficam o modelo, o repositório e o caso de uso. A camada `data` contém o banco local e o DAO. Compare com a [primeira versão do desafio](https://github.com/lualgoritmodev/arquivo-desafioandroidcore).
+A camada `ui` contém as telas e os ViewModels. Em `domain` ficam o modelo, o repositório e o caso de uso. A camada `data` contém o banco local e o DAO. Compare com a [primeira versão do desafio](https://github.com/lualgoritmodev/desafioandroidcore).
 
 ## Como explorar localmente
 
