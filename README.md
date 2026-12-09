@@ -9,3 +9,7 @@ A camada `ui` contém as telas e os ViewModels. Em `domain` ficam o modelo, o re
 ## Como explorar localmente
 
 Abra a raiz no Android Studio, sincronize o Gradle e execute o módulo `app` em um emulador ou aparelho com Android API 21 ou superior.
+
+## Origem do projeto
+
+Este projeto foi desenvolvido originalmente na minha conta anterior, [`lualgoritmo`](https://github.com/lualgoritmo/RefatorandoMVVMDesafio). Trouxe o repositório para esta conta com o histórico de commits preservado.
